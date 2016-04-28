@@ -58,3 +58,20 @@ To determine what permissions are used in the source the tool will search for co
 * `checkSelfPermission()` - determines whether the user has been granted this permission
 * `<uses-permission>` is when the application is seeking the user's permission to use some feature
 * `<permission>` is when the application is requiring other apps to seek the user's permission to use a custom feature of the app These are the developer's own permissions.
+
+### Project Goals
+
+It's intended that the tool will be available to researchers and developers to highlight any over or underprivilege areas within their apps. The team is planning on analyzing 10 - 15 custom permissions-heavy apps as well as several apps that already exist in the Play Store.
+
+Currently testing the following Android M apps:
+* Facebook Messenger
+* Instagram Layout
+* Facebook Lite 2
+* Facebook Lite 4
+* New York Times
+* Plex App
+* Oracle Suite of Apps
+
+License
+----
+BSD 
